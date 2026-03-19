@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Welcome to Ari Brownies</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background-color: #f5efe6; /* light cream background */
+        text-align: center;
+    }
+
+    .container {
+        margin-top: 100px;
+        padding: 40px;
+    }
+
+    .card {
+        background-color: #f7c6cc; /* soft pink */
+        padding: 50px;
+        border-radius: 30px;
+        width: 60%;
+        margin: auto;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+        color: #8b3a3a; /* brownish tone */
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+
+    p {
+        color: #5a3e36;
+        font-size: 18px;
+    }
+
+    .btn {
+        margin-top: 20px;
+        padding: 12px 25px;
+        background-color: #8b3a3a;
+        color: white;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    .btn:hover {
+        background-color: #6e2c2c;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>Welcome to Ari Brownies 🍫</h1>
+        <p>Freshly baked with love & sweetness 💕</p>
+        <button class="btn">Explore Menu</button>
+    </div>
+</div>
+
+</body>
+</html>
